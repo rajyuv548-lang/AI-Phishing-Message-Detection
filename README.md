@@ -20,11 +20,12 @@ Conclusion:
 
 The project aims to provide an effective and user-friendly solution for detecting phishing messages. By leveraging AI-based detection techniques, it seeks to help users recognise suspicious messages and make safer decisions while communicating digitally.
 
-Team Members Details:
+Team Members Details:-
 
-S.No.| SIC ID| Name of Student/Member| Email ID for GitHub| Role in Project
-1| To be added| Yuvraj| rajyuv548@gmail.com| Team Leader
-2| To be added| Anup| anupsharma0632@gmail.com| Data Lead
-3| To be added| Yash| yashbca029@gmail.com| Model Builder
-4| To be added| Khushi| Khushirawat282006@gmail.com| Research and Testing
-5| To be added| Harsh| yada30765@gmail.com| Presentation and Demo
+| S.No. | SIC ID | Name | GitHub Email ID | Role |
+|---|---|---|---|---|
+| 1 | To be added | Yuvraj | rajyuv548@gmail.com | Team Leader |
+| 2 | To be added | Anup | anupsharma0632@gmail.com | Data Lead |
+| 3 | To be added | Yash | yashbca029@gmail.com | Model Builder |
+| 4 | To be added | Khushi | Khushirawat282006@gmail.com | Research and Testing |
+| 5 | To be added | Harsh | yada30765@gmail.com | Presentation and Demo |
